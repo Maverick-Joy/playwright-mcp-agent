@@ -52,7 +52,8 @@ on:
 
       workflow-run-name:
         description: "Name of the workflow run"
-        required: true
+        required: false
+        type: string
         default: "Playwright Tests individually either ui/api/ui + api both"
 
 jobs:
