@@ -50,6 +50,11 @@ on:
           - "msedge"
           - "chrome"
 
+      workflow-run-name:
+        description: "Name of the workflow run"
+        required: true
+        default: "Playwright Tests individually either ui/api/ui + api both"
+
 jobs:
   ui-tests:
     if: >-
